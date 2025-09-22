@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>React Greeting</title>
+		<script
+			crossorigin
+			src="https://unpkg.com/react@18/umd/react.development.js"></script>
+		<script
+			crossorigin
+			src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+	</head>
+	<body>
+		<div id="root"></div>
+
+		<script type="text/babel">
+			function Greeting(props) {
+				return <h1>Hello, {props.name}!</h1>;
+			}
+
+			function AboutMe(props) {
+				return <h2>How are you feeling today, {props.name}?</h2>;
+			}
+
+			function App() {
+				return (
+					<div>
+						<Greeting name="Alex" />
+						<Greeting name="Maria" />
+						<Greeting name="Codespaces" />
+						<AboutMe name="Pedro" />
+					</div>
+				);
+			}
+
+			const root = ReactDOM.createRoot(document.getElementById("root"));
+			root.render(<App />);
+		</script>
+	</body>
+</html>
